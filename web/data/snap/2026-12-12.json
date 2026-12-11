@@ -1,0 +1,836 @@
+{
+ "date": "2026-12-12",
+ "brief": {
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T20:53:09.365Z",
+  "siteUrl": "https://solbrief-ftqinp9pg78.qoder.zone",
+  "sol": {
+   "price": 56.1145606642,
+   "chg24": -4.652,
+   "vol24": 2003751290.43405
+  },
+  "movers": [
+   {
+    "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+    "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+    "symbol": "Punch",
+    "name": "パンチ",
+    "img": "https://coin-images.coingecko.com/coins/images/102171922/large/resized-custom_%281%29.jpg?1770780738",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.0031458105823287488,
+    "chg24": 623.487,
+    "vol24": 13632610.7590731,
+    "liq": 378950.8805,
+    "buys": 78477,
+    "sells": 57902,
+    "ageH": 7427.867879166667,
+    "flags": [
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   },
+   {
+    "pool": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+    "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+    "symbol": "MOONCAT",
+    "name": "MOONCAT",
+    "img": "https://assets.geckoterminal.com/8xe85ub5rkyoua8stvci080tz52d",
+    "pair": "WBTC",
+    "dex": "pumpswap",
+    "price": 0.00020080000907807285,
+    "chg24": 380.534,
+    "vol24": 4827803.41231307,
+    "liq": 44520.745,
+    "buys": 48632,
+    "sells": 38326,
+    "ageH": 19.850101666666667,
+    "flags": [
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     },
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   },
+   {
+    "pool": "8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ",
+    "mint": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
+    "symbol": "パンチ",
+    "name": "Justice for punch",
+    "img": "https://assets.geckoterminal.com/8s22xb13nf0tqpob96ujm5jx4213",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.00006473823190625055,
+    "chg24": 171.258,
+    "vol24": 2478627.00249956,
+    "liq": 18283.2582,
+    "buys": 30521,
+    "sells": 24275,
+    "ageH": 12.340101666666667,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     },
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   },
+   {
+    "pool": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
+    "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+    "symbol": "BITPE",
+    "name": "Bitcoin Pepe",
+    "img": "https://assets.geckoterminal.com/pkqjkzgi4vl3wwyfsjvjijsldzn6",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.00003204947729491038,
+    "chg24": -96.822,
+    "vol24": 1998503.1909694,
+    "liq": 11613.3157,
+    "buys": 184757,
+    "sells": 139707,
+    "ageH": 27.048712777777776,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     },
+     {
+      "k": "dump",
+      "t": "dump"
+     }
+    ]
+   },
+   {
+    "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+    "symbol": "TWO",
+    "name": "TwoStrangers",
+    "img": "https://coin-images.coingecko.com/coins/images/102180636/large/sje2wjw2pf30losm0bzis3h7mwup.?1796870949",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.0009138895134349167,
+    "chg24": -34.967,
+    "vol24": 1913738.83579887,
+    "liq": 76720.4621,
+    "buys": 14983,
+    "sells": 13295,
+    "ageH": 56.71565722222222,
+    "flags": []
+   },
+   {
+    "pool": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "symbol": "STONK",
+    "name": "STONK",
+    "img": "https://coin-images.coingecko.com/coins/images/102175239/large/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603",
+    "pair": "SOL",
+    "dex": "orca",
+    "price": 0.05008462971186213,
+    "chg24": -16.431,
+    "vol24": 1211385.85517375,
+    "liq": 911305.8454,
+    "buys": 3984,
+    "sells": 2498,
+    "ageH": 3088.9156572222223,
+    "flags": []
+   },
+   {
+    "pool": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+    "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+    "symbol": "QEPE",
+    "name": "Quantum Pepe",
+    "img": "https://coin-images.coingecko.com/coins/images/102180650/large/sw0fw9thlxak2tzzevt84bio2smz.?1796974878",
+    "pair": "WBTC",
+    "dex": "pumpswap",
+    "price": 0.00029289248583396903,
+    "chg24": -10.014,
+    "vol24": 1118613.53887582,
+    "liq": 56632.7658,
+    "buys": 11659,
+    "sells": 8011,
+    "ageH": 45.540101666666665,
+    "flags": []
+   },
+   {
+    "pool": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+    "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+    "symbol": "Poppy",
+    "name": "Justice For Poppy",
+    "img": "https://coin-images.coingecko.com/coins/images/102180577/large/hkm10wz4mnqv77iqnqjk7n7iz0kz.?1796735867",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.0003189997451752386,
+    "chg24": 140.683,
+    "vol24": 1066853.32203124,
+    "liq": 45294.005,
+    "buys": 12787,
+    "sells": 9213,
+    "ageH": 101.455935,
+    "flags": [
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   },
+   {
+    "pool": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
+    "mint": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+    "symbol": "PONKE",
+    "name": "Ponke",
+    "img": "https://coin-images.coingecko.com/coins/images/33929/large/ponke-logo.png?1747200908",
+    "pair": "SOL",
+    "dex": "raydium",
+    "price": 0.018314872294350883,
+    "chg24": 62.93,
+    "vol24": 925065.309435792,
+    "liq": 989213.2064,
+    "buys": 4466,
+    "sells": 4474,
+    "ageH": 26008.711490555557,
+    "flags": []
+   },
+   {
+    "pool": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+    "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+    "symbol": "bob",
+    "name": "bob",
+    "img": "https://assets.geckoterminal.com/3sz37qqzqkcl4p8fl4doqul03tph",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.00009657131848561214,
+    "chg24": -64.924,
+    "vol24": 810251.859680346,
+    "liq": 22737.1037,
+    "buys": 9579,
+    "sells": 8419,
+    "ageH": 28.414268333333332,
+    "flags": [
+     {
+      "k": "dump",
+      "t": "dump"
+     }
+    ]
+   },
+   {
+    "pool": "DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
+    "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
+    "symbol": "PUNCH",
+    "name": "Remember Punch",
+    "img": "https://assets.geckoterminal.com/r44xb0jsub1tabg0u4o9xeg42vji",
+    "pair": "STONK",
+    "dex": "raydium",
+    "price": 0.00007667014165487049,
+    "chg24": 23.107,
+    "vol24": 740993.393277853,
+    "liq": 18608.0953,
+    "buys": 6404,
+    "sells": 4916,
+    "ageH": 11.77232388888889,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     }
+    ]
+   },
+   {
+    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+    "symbol": "CLAUDIA",
+    "name": "Claudia",
+    "img": "https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.010670419616519466,
+    "chg24": -18.881,
+    "vol24": 730579.847396923,
+    "liq": 468346.7028,
+    "buys": 3836,
+    "sells": 3257,
+    "ageH": 1579.1442683333332,
+    "flags": []
+   }
+  ],
+  "fresh": [
+   {
+    "pool": "AV2VSEKWit1k95Lso4S4QZBiB6KAGvrECJLKgsejMZkh",
+    "mint": "DrGpe43UbY6wvV9kyqNu3ZkPyZ63ijjDtmroXkApiuCR",
+    "symbol": "PIRATE",
+    "name": "Pirate Face",
+    "img": "https://assets.geckoterminal.com/jxdgqytervtf28f85hq1p8ocr6qf",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.000052022926883768154,
+    "chg24": 26.106,
+    "vol24": 3600.5389726578,
+    "liq": 16088.8516,
+    "buys": 33,
+    "sells": 28,
+    "ageH": 0.011212777777777778,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "new",
+      "t": "new pool"
+     }
+    ]
+   },
+   {
+    "pool": "CVad4EwWG8cBNXB4XTPrJht4QeesNLbreN3odyRzh51M",
+    "mint": "5s2fKtJg377hqPUVb3VQKJjhzRpj5nNPLvJLf3Hbpump",
+    "symbol": "LMAO",
+    "name": "LMAO",
+    "img": "https://assets.geckoterminal.com/c6ta8p58j5f5208v6ix3yr2bymur",
+    "pair": "SOL",
+    "dex": "pump-fun",
+    "price": 0.000005451858971659798,
+    "chg24": 30.427,
+    "vol24": 62.1156168274,
+    "liq": 2863.1664,
+    "buys": 8,
+    "sells": 6,
+    "ageH": 0.009823888888888889,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "new",
+      "t": "new pool"
+     }
+    ]
+   },
+   {
+    "pool": "G51FRp3yUo6De4BMdHCXSPLZrYPuKEZDo89Gv1h8tD1m",
+    "mint": "4T7br9UcRSCXaHVoGSjPz9wn3gXzs7fpWr3WGp8opump",
+    "symbol": "$GOAT",
+    "name": "goat coin",
+    "img": null,
+    "pair": "SOL",
+    "dex": "pump-fun",
+    "price": 0.000005606887634699502,
+    "chg24": 0,
+    "vol24": 17.1361817675,
+    "liq": 2475.33415374117,
+    "buys": 1,
+    "sells": 0,
+    "ageH": 0.008157222222222222,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "new",
+      "t": "new pool"
+     }
+    ]
+   },
+   {
+    "pool": "FCo9D67rDwHTU3unoJta9gqcnP7fmJ2hSEU6jZs6sahb",
+    "mint": "8bDcK4YTp8cqFUz28bSw9qD5zyoWTrjMwdqX15Czpump",
+    "symbol": "Neigh",
+    "name": "Neigh Coin",
+    "img": "https://assets.geckoterminal.com/u61zy7y7e2492tnnyxlygkifo9dn",
+    "pair": "CALYPSO",
+    "dex": "pump-fun",
+    "price": 0.0000030621447464349364,
+    "chg24": -1.651,
+    "vol24": 292.4919981526,
+    "liq": 2409.8289,
+    "buys": 2,
+    "sells": 8,
+    "ageH": 0.010657222222222222,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "new",
+      "t": "new pool"
+     }
+    ]
+   },
+   {
+    "pool": "GMrBUFxwDKPeGDUPXz18ydp9LckuZNPMeethmp3RXVcM",
+    "mint": "H5cZVH1QKhLxtogZ77Wp2WVD8zo9Grrm9E1YQ79rpump",
+    "symbol": "AI",
+    "name": "Alien Inu",
+    "img": "https://assets.geckoterminal.com/tv53k17imh5nwsggw8iflmszhqo9",
+    "pair": "SOL",
+    "dex": "pump-fun",
+    "price": 0.0000018216972515692357,
+    "chg24": -19.141,
+    "vol24": 916.5244677545,
+    "liq": 1998.3521,
+    "buys": 12,
+    "sells": 18,
+    "ageH": 0.010379444444444445,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "new",
+      "t": "new pool"
+     }
+    ]
+   },
+   {
+    "pool": "8kNmMbM1Nh8tbT1fwEJNNdz4FXSwhHsofpsfa5wgJ3F",
+    "mint": "Cy2piDk5SB5wBb4FqHkN4kJhpe5ERo1Q1suULV8xxMtD",
+    "symbol": "PANDA",
+    "name": "Hyper Panda",
+    "img": "https://assets.geckoterminal.com/3c8e1ffvfl4a30vz6oxi641ue3ji",
+    "pair": "SOL",
+    "dex": "pump-fun",
+    "price": 0.0000017880000529635498,
+    "chg24": 0,
+    "vol24": 3.3341741158,
+    "liq": 1789.74118770808,
+    "buys": 1,
+    "sells": 0,
+    "ageH": 0.007601666666666666,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "new",
+      "t": "new pool"
+     }
+    ]
+   },
+   {
+    "pool": "Yc21kbbVumE4MGmWAAdrNoZGpHS6hyM1f59RmpC6LDh",
+    "mint": "2yamejpk3bDwkekafNbMn5ZGXPFgC3kRjKKnSxufwoZP",
+    "symbol": "TWBTC",
+    "name": "TestWBTC",
+    "img": "https://assets.geckoterminal.com/8fswzph5pkyb1zwqh2nf4ewohfeh",
+    "pair": "WBTC",
+    "dex": "meteora-dbc",
+    "price": 0.0000017650642093327445,
+    "chg24": 0,
+    "vol24": 1.0292484254,
+    "liq": 1765.88512705533,
+    "buys": 1,
+    "sells": 0,
+    "ageH": 0.009268333333333333,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "new",
+      "t": "new pool"
+     }
+    ]
+   },
+   {
+    "pool": "7aKPSCxyjeocewTwhPo6c7gRh5dUvbTKPCCpenFo5PxR",
+    "mint": "5jvGrWmVmKAjoHsmE1UrqA9WBGx9yhGAGU8sm3rNpump",
+    "symbol": "BBCOIN",
+    "name": "Bob Coin",
+    "img": "https://assets.geckoterminal.com/8jl1qvga0a9cr7d8mt7pz3vj0lq5",
+    "pair": "SOL",
+    "dex": "pump-fun",
+    "price": 0.0000028539621182648576,
+    "chg24": 40.463,
+    "vol24": 107.1873193723,
+    "liq": 1543.4273,
+    "buys": 12,
+    "sells": 7,
+    "ageH": 0.013712777777777779,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "new",
+      "t": "new pool"
+     }
+    ]
+   },
+   {
+    "pool": "5MVwBQAer6NweJmWfu7bVRyzKAtY9vEpVszEZFa1KSFh",
+    "mint": "4NTDtQpibRShduuQFgj4MksQciVyEz7Lik1Xa9uzmMoy",
+    "symbol": "NW",
+    "name": "Naomi Whitehead",
+    "img": null,
+    "pair": "SOL",
+    "dex": "pump-fun",
+    "price": 0.000001666973650900014,
+    "chg24": 0,
+    "vol24": 55.4833180996,
+    "liq": 1321.05941246876,
+    "buys": 1,
+    "sells": 0,
+    "ageH": 0.0070461111111111115,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "new",
+      "t": "new pool"
+     }
+    ]
+   },
+   {
+    "pool": "Gre63ojSd8kTjFCmoLsja1H8Pt3m4znDu4ix8WLn3Tua",
+    "mint": "5PKWEayT61bB4S7fS575z5fbTmj5LdQH8oZy5Pkcpump",
+    "symbol": "CLAUDELIGU",
+    "name": "CLAUDELIGULA",
+    "img": "https://assets.geckoterminal.com/2uew9yua7at5pkupjuys5f7xpgk0",
+    "pair": "SOL",
+    "dex": "pump-fun",
+    "price": 0.000001314616984534168,
+    "chg24": 0,
+    "vol24": 3.3341711123,
+    "liq": 1267.55042098719,
+    "buys": 1,
+    "sells": 0,
+    "ageH": 0.008157222222222222,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "new",
+      "t": "new pool"
+     }
+    ]
+   }
+  ],
+  "byVol": [
+   {
+    "pool": "14EZLkaPRJLTTfZMg6mQhwtgsfcRcJmEeJdDKkYqmV3d",
+    "mint": "7Nbq8mJDQS21UifLhpeH7rzWMMMtbV7JpMAFtctudWdb",
+    "symbol": "TENEO",
+    "name": "Teneo",
+    "img": "https://assets.geckoterminal.com/jwry5j0olm6sebdd7atpaydez3s9",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.000013983108119399921,
+    "chg24": 19.274,
+    "vol24": 40540108.690881,
+    "liq": 0.2867,
+    "buys": 54640,
+    "sells": 48001,
+    "ageH": 22.874546111111112,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     }
+    ]
+   },
+   {
+    "pool": "BJ998BdwvxqyEj5NdF6xhPV3P9TChCjn3YsSpHxmSnDy",
+    "mint": "Cg9TukJvDYKt1h4CKmxH4nKK5kt8n6Yajc1yDuEWzVJA",
+    "symbol": "UOF",
+    "name": "UOF",
+    "img": "https://assets.geckoterminal.com/duip6y4ddu6cjlf602fow5z0ki7r",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.0001450584951576269,
+    "chg24": 270.215,
+    "vol24": 26526084.2022868,
+    "liq": 0.0112,
+    "buys": 39663,
+    "sells": 20453,
+    "ageH": 6.104268333333334,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     },
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   },
+   {
+    "pool": "5Fm6qKaQaWUVDRfFYcMMXiwXgUFwMhY6r6A67KqcBZ62",
+    "mint": "HLMGGWukYMLapsJuwPPnJ2FfqD2XM9DYFgB2FxSm4C6U",
+    "symbol": "UOF",
+    "name": "United Oil Fund",
+    "img": "https://assets.geckoterminal.com/7r1nm6jqbbcy6arbx8abytnxf1sk",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.010395231181646728,
+    "chg24": 23550.716,
+    "vol24": 24184446.7341107,
+    "liq": 2.8045,
+    "buys": 39263,
+    "sells": 18155,
+    "ageH": 19.956490555555554,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     },
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   },
+   {
+    "pool": "8RjK2Mz3vxG36eUK4nmWg5TC4Hs4eGxLNywRkvppkUWP",
+    "mint": "8PFLZ99B3L5L1SfE8PQ4ReZ6tfJMWMNpiVSGznuzB6rJ",
+    "symbol": "Punch",
+    "name": "パンチ",
+    "img": "https://assets.geckoterminal.com/iwvz3js92jhpb7iqdszvkeoaledv",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.00012059142069242373,
+    "chg24": 183.005,
+    "vol24": 22272259.5850532,
+    "liq": 0.00227390795108166,
+    "buys": 35668,
+    "sells": 16967,
+    "ageH": 11.849268333333333,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     },
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   },
+   {
+    "pool": "AWTq552WpXCJL6N8JyRozKZ2P9o3uNef4XeJooUPf684",
+    "mint": "DUSTYE5XciGs4w9b167SufQm6UKtKnxBtc4nbsYECAhc",
+    "symbol": "MOONCAT",
+    "name": "MOONCAT",
+    "img": "https://assets.geckoterminal.com/yrr65u5g64coz9za3ebatkht0q7s",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.0004985857001024179,
+    "chg24": 846.705,
+    "vol24": 20814071.569789,
+    "liq": 0.0169,
+    "buys": 19000,
+    "sells": 18856,
+    "ageH": 19.107601666666667,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     },
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   },
+   {
+    "pool": "2vjqUgaxvXBjw6oHcUQo1DivUrHiWQDunVqz9JndVtsf",
+    "mint": "41pjP97eo2zxS1HiYztf7rLgN1VrwBpionewnUpvpL2J",
+    "symbol": "OPENSEA",
+    "name": "OpenSea",
+    "img": "https://assets.geckoterminal.com/gwjmpyvosuvvidw55r3id048dlkg",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.00016413814015501762,
+    "chg24": 149.877,
+    "vol24": 19844141.2732365,
+    "liq": 162722.1186,
+    "buys": 29864,
+    "sells": 24700,
+    "ageH": 3.7753794444444444,
+    "flags": [
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     },
+     {
+      "k": "new",
+      "t": "new pool"
+     },
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   },
+   {
+    "pool": "4P1nKjnW8enijMRD7r9ueJT4ZuKrfRddC7K5boqTdyUy",
+    "mint": "7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS",
+    "symbol": "PREDICT",
+    "name": "predict",
+    "img": "https://assets.geckoterminal.com/9plokjfzf7t1ayw064e1143e3erm",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.0005096915783660752,
+    "chg24": 1042.811,
+    "vol24": 19618271.6520153,
+    "liq": 179152.3024,
+    "buys": 36340,
+    "sells": 18130,
+    "ageH": 7.347323888888889,
+    "flags": [
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     },
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   },
+   {
+    "pool": "8yLBE279H3gQ3vSANwvV4NXeYxGfwas3DpMLs9o6qmgB",
+    "mint": "7PS3hXEvq7qNJwC6oDUB941cjfkvqiw3MmeHf7isCxGP",
+    "symbol": "VYN",
+    "name": "VyNetwork",
+    "img": "https://assets.geckoterminal.com/33dg2viupz6957phcr6najwcws6i",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.004632844731676773,
+    "chg24": 7826.419,
+    "vol24": 19522132.835387,
+    "liq": 0.1967,
+    "buys": 28866,
+    "sells": 24004,
+    "ageH": 8.651490555555556,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     },
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   },
+   {
+    "pool": "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt",
+    "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+    "symbol": "ANT",
+    "name": "Anthropic - Backpack Securities",
+    "img": null,
+    "pair": "USDC",
+    "dex": "meteora",
+    "price": 120.98721948692338,
+    "chg24": 3.915,
+    "vol24": 19356017.3219872,
+    "liq": 629133.0667,
+    "buys": 34769,
+    "sells": 32524,
+    "ageH": 529.4667683333333,
+    "flags": []
+   },
+   {
+    "pool": "B6ozBEKgGxi5J1yk6NhZZ9XaCMJ7npt2k45hGnvcjuh6",
+    "mint": "J8xRfnZpVVsLz5YQr7ViWzLgACsXWsq49YgL34PEcDUY",
+    "symbol": "DAC",
+    "name": "Quantum Chain",
+    "img": "https://assets.geckoterminal.com/pt7c9exq4bda65eu9rmctw1uvild",
+    "pair": "SOL",
+    "dex": "pumpswap",
+    "price": 0.00019350167679745318,
+    "chg24": 109.12,
+    "vol24": 19008848.2714856,
+    "liq": 0.0169,
+    "buys": 28331,
+    "sells": 14189,
+    "ageH": 26.229546111111112,
+    "flags": [
+     {
+      "k": "thin",
+      "t": "thin liq"
+     },
+     {
+      "k": "churn",
+      "t": "churn 40x+"
+     },
+     {
+      "k": "pump",
+      "t": "pump"
+     }
+    ]
+   }
+  ],
+  "stats": {
+   "hotCount": 12,
+   "thinCount": 3,
+   "freshCount": 10,
+   "flagCount": 32,
+   "riskiest": "パンチ"
+  },
+  "notes": [
+   "TENEO tops volume ($40.54M USD) on only $0.29 of liquidity — treat that volume as noise, not demand.",
+   "Hottest trending token: Punch at +623.5% 24h, 13.63M volume.",
+   "10 fresh pools on the radar — largest is PIRATE with $16.1K liquidity, 1m old.",
+   "3 of 12 trending tokens sit under $20k liquidity. Read the flags before you buy."
+  ],
+  "thread": [
+   "☀️ Solana morning brief — Dec 11\nSOL $56.11 (-4.7% 24h) · 2.00B USD token volume",
+   "🔥 Hottest: $Punch +623.5% 24h · 13.63M traded · 379.0K liquidity · ⚠️ pump",
+   "🆕 10 new pools live now. Biggest: $PIRATE at 16.1K liquidity (1m old)",
+   "⚠️ 3/12 trending tokens under $20k liquidity.\nFull brief → https://solbrief-ftqinp9pg78.qoder.zone"
+  ]
+ }
+}
