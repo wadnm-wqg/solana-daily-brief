@@ -1,0 +1,8 @@
+{
+  "name": "solbrief",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "snap": "node scripts/snapshot.mjs"
+  }
+}
