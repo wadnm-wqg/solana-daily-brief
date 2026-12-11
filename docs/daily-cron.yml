@@ -1,0 +1,31 @@
+name: daily-brief
+
+on:
+  schedule:
+    - cron: "5 1 * * *" # 01:05 UTC daily
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generate today's brief
+        run: node scripts/snapshot.mjs
+      - name: Commit snapshot
+        run: |
+          git config user.name "solbrief-bot"
+          git config user.email "solbrief-bot@users.noreply.github.com"
+          git add web/data
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "brief: $(date -u +%F)"
+            git push
+          fi
