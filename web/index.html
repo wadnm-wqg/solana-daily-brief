@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SolBrief — Solana's daily on-chain brief</title>
+<meta name="description" content="A one-page morning brief for Solana: what's trading, what's new, and which pools look risky — rebuilt from live CoinGecko onchain data every day.">
+<meta property="og:title" content="SolBrief — Solana's daily on-chain brief">
+<meta property="og:description" content="Hot pools, fresh launches and risk flags on Solana, in one page. Rebuilt daily from CoinGecko onchain data.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23191a16'/%3E%3Cpath d='M8 11h16M8 16h16M8 21h10' stroke='%23f2eee3' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://api.geckoterminal.com" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="/" aria-label="SolBrief home">SOL<em>BRIEF</em></a>
+    <div class="dateline">
+      <span id="dayline">Solana's daily on-chain brief</span>
+      <span class="sep">·</span>
+      <span id="stamp">loading…</span>
+    </div>
+    <div class="controls">
+      <button id="refresh" class="btn" type="button" title="Refresh live data">Refresh</button>
+      <select id="archive" class="btn" aria-label="Archived briefs" hidden></select>
+    </div>
+  </div>
+  <div class="rule" aria-hidden="true"></div>
+</header>
+
+<main id="app" aria-live="polite">
+  <section class="loading">
+    <p class="kicker">Pulling live pool data</p>
+    <p>Reading Solana pools from CoinGecko's onchain API…</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Data: CoinGecko onchain / GeckoTerminal public API. Refreshed live; snapshots archived daily.</p>
+  <p>SolBrief reads data, it is not financial advice. Thin liquidity hurts — check any token at <a href="https://tokencheck-ftqinp9pg78.qoder.zone" rel="noopener">TokenCheck</a>.</p>
+</footer>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>
