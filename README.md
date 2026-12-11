@@ -43,7 +43,7 @@ The page refreshes itself every 2 minutes and retries with backoff when the publ
 
 ## Daily archive
 
-`scripts/snapshot.mjs` builds the same brief server-side and writes `web/data/snap/YYYY-MM-DD.json` plus `web/data/index.json`. A GitHub Action (`.github/workflows/daily.yml`) runs it at 01:05 UTC every day and commits the snapshot, so the site keeps a verifiable daily trail and past editions are browsable from the header dropdown.
+`scripts/snapshot.mjs` builds the same brief server-side and writes `web/data/snap/YYYY-MM-DD.json` plus `web/data/index.json`. `docs/daily-cron.yml` is a ready-to-use GitHub Actions job (copy it to `.github/workflows/` in a repository where your token has workflow scope) that runs the script at 01:05 UTC and commits the snapshot — or run the script from any cron runner. Past editions are browsable from the header dropdown.
 
 ```bash
 node scripts/snapshot.mjs            # snapshot for today (UTC)
